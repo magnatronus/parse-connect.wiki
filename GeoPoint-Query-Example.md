@@ -2,6 +2,8 @@ This shows using the *where* param of an Object query to find data using the **$
 
     import "dart:convert";
 
+I am storing info on Places with a GeoPoint column (called Location) and needed to query for nearby places, so this is how I did it:
+
 
 ```
 // create our Where query as a map
