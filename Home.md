@@ -1,3 +1,3 @@
-Welcome to the parse-connect wiki!
+Welcome to the Parse-Connect wiki!
 
-[GeoPoint Query Example](https://github.com/magnatronus/parse-connect/wiki/GeoPoint-Query-Example)
+As and when I come across something that may be useful, it will be added here. 
