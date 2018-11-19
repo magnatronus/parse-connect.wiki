@@ -1,4 +1,4 @@
-Following on from the [GeoPoint](https://github.com/magnatronus/parse-connect/wiki/GeoPoint-Query-Example) query example the code below shows a query against a date field so that a range of date  acn be used. This example shows querying  to get records between a start and end date.
+Following on from the [GeoPoint](https://github.com/magnatronus/parse-connect/wiki/GeoPoint-Query-Example) query example the code below shows a query against a date field so that a range of date  can be used. This example shows querying  to get records between a start and end date.
 
 
 ```
