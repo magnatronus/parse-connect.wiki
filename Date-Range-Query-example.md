@@ -1,1 +1,11 @@
-Following on from the GeoPoint query 
+Following on from the [GeoPoint](https://github.com/magnatronus/parse-connect/wiki/GeoPoint-Query-Example) query example the code below shows a query against a date field so that a range of date  acn be used. This example shows querying  to get records between a start and end date.
+
+
+```
+Map where = { 
+  "date": { 
+    "\$gte": {"__type": "Date", "iso": start.toIso8601String()},
+    "\$lt": {"__type": "Date", "iso": end.toIso8601String()}
+  }
+};
+```
