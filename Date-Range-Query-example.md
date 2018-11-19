@@ -8,4 +8,9 @@ Map where = {
     "\$lt": {"__type": "Date", "iso": end.toIso8601String()}
   }
 };
+
+// now query the server
+ParseConnect.ParseResult result = await api.object("Diary").query(
+    where: jsonEncode(where)
+);
 ```
