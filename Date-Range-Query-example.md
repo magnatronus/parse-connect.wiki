@@ -1,0 +1,1 @@
+Following on from the GeoPoint query 
